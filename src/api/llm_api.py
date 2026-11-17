@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 from api.models import Message
 
 
-API_URL = "https://api.siliconflow.cn/v1/chat/completions"
+API_URL = "https://api.siliconflow.com/v1/chat/completions"
 MODEL = "deepseek-ai/DeepSeek-V4-Flash"
 
 

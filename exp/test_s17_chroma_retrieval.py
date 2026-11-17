@@ -16,7 +16,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATABASE_DIR = PROJECT_ROOT / "data/vector_db/s17_chroma_experiment"
 MANIFEST_PATH = DATABASE_DIR / "manifest.json"
 COLLECTION_NAME = "s17_en_v8_2_experiment"
-EMBEDDING_API_URL = "https://api.siliconflow.cn/v1/embeddings"
+EMBEDDING_API_URL = "https://api.siliconflow.com/v1/embeddings"
 DEFAULT_RESULT_COUNT = 3
 
 

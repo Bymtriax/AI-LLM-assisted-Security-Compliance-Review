@@ -20,8 +20,8 @@ DATABASE_DIR = PROJECT_ROOT / "data/vector_db/s17_chroma_experiment"
 MANIFEST_PATH = DATABASE_DIR / "manifest.json"
 
 COLLECTION_NAME = "s17_en_v8_2_experiment"
-EMBEDDING_API_URL = "https://api.siliconflow.cn/v1/embeddings"
-EMBEDDING_MODEL = "Qwen/Qwen3-VL-Embedding-8B"
+EMBEDDING_API_URL = "https://api.siliconflow.com/v1/embeddings"
+EMBEDDING_MODEL = "Qwen/Qwen3-Embedding-8B"
 # SiliconFlow returns response indexes 0-7 for a batch of eight.  Larger
 # requests are internally split and restart those indexes, so eight preserves
 # a one-to-one, directly verifiable response-index mapping.

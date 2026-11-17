@@ -12,8 +12,8 @@ from dotenv import load_dotenv
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-API_URL = "https://api.siliconflow.cn/v1/embeddings"
-MODEL = "Qwen/Qwen3-VL-Embedding-8B"
+API_URL = "https://api.siliconflow.com/v1/embeddings"
+MODEL = "Qwen/Qwen3-Embedding-8B"
 MAX_BATCH_SIZE = 8
 
 

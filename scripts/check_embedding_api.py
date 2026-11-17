@@ -11,8 +11,8 @@ from urllib.request import Request, urlopen
 from dotenv import load_dotenv
 
 
-API_URL = "https://api.siliconflow.cn/v1/embeddings"
-MODEL = "Qwen/Qwen3-VL-Embedding-8B"
+API_URL = "https://api.siliconflow.com/v1/embeddings"
+MODEL = "Qwen/Qwen3-Embedding-8B"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CHECK_TEXT = "\n".join(
     [
