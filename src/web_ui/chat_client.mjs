@@ -15,7 +15,7 @@ export class ChatClient {
   async send(content) {
     const text = content.trim();
     if (!text) {
-      throw new Error("请输入消息。");
+      throw new Error("Please enter a message.");
     }
 
     const userMessage = { role: "user", content: text };
@@ -26,14 +26,14 @@ export class ChatClient {
     });
 
     if (!response.ok) {
-      throw new Error(`请求失败（HTTP ${response.status}）。`);
+      throw new Error(`Request failed (HTTP ${response.status}).`);
     }
 
     let body;
     try {
       body = await response.json();
     } catch {
-      throw new Error("服务返回的内容不是有效 JSON。");
+      throw new Error("Server response is not valid JSON.");
     }
 
     const replies = body?.messages;
@@ -48,7 +48,7 @@ export class ChatClient {
           message.content.trim()
       )
     ) {
-      throw new Error("服务返回的消息格式无效。");
+      throw new Error("Server returned an invalid message format.");
     }
 
     this.#messages.push(userMessage, ...replies);

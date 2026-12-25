@@ -127,6 +127,6 @@ test("invalid server messages do not enter history", async () => {
     }),
   });
 
-  await assert.rejects(client.send("question"), /消息格式无效/);
+  await assert.rejects(client.send("question"), /invalid message format/);
   assert.deepEqual(client.messages, []);
 });
